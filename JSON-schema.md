@@ -3,8 +3,7 @@ VKSC needs the pipeline state to be represented in a format that can be used for
 The JSON schema is a document that describes the format for the actual JSON data. Applications may choose to create this JSON data in several ways:
 1. Using the generated code directly.
 2. Hand-code the JSON data. 
-3. Using a layer approach (not yet released).
-
+3. Using the JSON Generation layer (see https://github.com/KhronosGroup/VulkanTools-ForSC/blob/sc_main/layersvt/json_layer_README.md).
 
 ## Usage
 The existing Vulkan registry scripts have been used for generation of JSON related components. To generate the components, go into the xml folder in the VulkanSC repository.
